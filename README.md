@@ -19,7 +19,7 @@ SETUP
 <br/>
 
 <a href="https://github.com/Gaganbt1808"><img src="https://img.shields.io/badge/GitHub-Gaganbt1808-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+<a href="(https://www.linkedin.com/in/gaganbt018)"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
 <img src="https://komarev.com/ghpvc/?username=Gaganbt1808&style=for-the-badge&color=0E7490" alt="Profile views" />
 
 <br/><br/>
