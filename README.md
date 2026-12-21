@@ -1,5 +1,5 @@
 <!--
-GAGAN BEDI — GITHUB PROFILE README
+GAGAN B T — GITHUB PROFILE README
 SETUP
 1. Create a PUBLIC repository named exactly: Gaganbt1808
 2. Save this file as README.md in the root of that repository.
@@ -10,7 +10,7 @@ SETUP
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=220&text=GAGAN%20BEDI&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=DATA%20ANALYTICS%20%7C%20PYTHON%20%7C%20SQL%20%7C%20MACHINE%20LEARNING&descAlignY=68&descSize=15&color=0:071426,45:102D50,100:1769AA" width="100%" alt="Gagan B T — Data Analytics and Machine Learning" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=220&text=GAGAN%20B T&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=DATA%20ANALYTICS%20%7C%20PYTHON%20%7C%20SQL%20%7C%20MACHINE%20LEARNING&descAlignY=68&descSize=15&color=0:071426,45:102D50,100:1769AA" width="100%" alt="Gagan B T — Data Analytics and Machine Learning" />
 
 <a href="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Turning+data+into+meaningful+insights;Exploring+Python%2C+SQL+and+Power+BI;Learning+through+analytics+and+ML+projects">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Turning+data+into+meaningful+insights;Exploring+Python%2C+SQL+and+Power+BI;Learning+through+analytics+and+ML+projects" alt="Animated introduction" />
